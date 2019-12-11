@@ -1,4 +1,5 @@
-Original test case: https://www.testdome.com/questions/sql/users-and-roles/30706?visibility=1&skillId=17
+Original test case:<br>
+https://www.testdome.com/questions/sql/users-and-roles/30706?visibility=1&skillId=17
 
 **The following two tables are used to define users and their respective roles:**
 
